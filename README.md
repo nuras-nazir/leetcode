@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/nuras-nazir/leetcode/tree/master/0012-integer-to-roman) |
 | [0069-sqrtx](https://github.com/nuras-nazir/leetcode/tree/master/0069-sqrtx) |
+| [0319-bulb-switcher](https://github.com/nuras-nazir/leetcode/tree/master/0319-bulb-switcher) |
 ## Binary Search
 |  |
 | ------- |
@@ -45,4 +46,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/nuras-nazir/leetcode/tree/master/0012-integer-to-roman) |
 | [0160-intersection-of-two-linked-lists](https://github.com/nuras-nazir/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/nuras-nazir/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
